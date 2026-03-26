@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "content-repurposer": {
+      "command": "npx",
+      "args": [
+        "content-mcp"
+      ]
+    }
+  }
+}

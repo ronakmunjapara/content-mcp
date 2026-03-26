@@ -1,0 +1,45 @@
+# Content Repurposer MCP Server Configuration
+# For Antigravity/Continue
+
+name: Content Repurposer MCP
+version: 1.0.0
+schema: v1
+
+mcpServers:
+  - name: content-repurposer
+    command: npx
+    args:
+      - content-mcp
+    env: {}
+
+---
+
+# Alternative: Use npm start with local path
+
+# name: Content Repurposer MCP
+# version: 1.0.0
+# schema: v1
+
+# mcpServers:
+#   - name: content-repurposer
+#     command: npm
+#     args:
+#       - start
+#       - --prefix
+#       - /Users/ronakmunjapara/Desktop/Ronak/Learnings/MCP
+#     env: {}
+
+---
+
+# Alternative: Use node with full path
+
+# name: Content Repurposer MCP
+# version: 1.0.0
+# schema: v1
+
+# mcpServers:
+#   - name: content-repurposer
+#     command: /opt/homebrew/opt/node@24/bin/node
+#     args:
+#       - /Users/ronakmunjapara/Desktop/Ronak/Learnings/MCP/dist/server.js
+#     env: {}
